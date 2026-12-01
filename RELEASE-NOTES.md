@@ -1,5 +1,9 @@
 # Auto-Dasher release notes
 
+## v2.35 (version code 47)
+- New: the Skip List. Add a business name in the app and every offer from that business is a SKIP, whatever it pays — and in the automatic modes it declines like any other SKIP. Matching is forgiving: "Walmart" also catches "Walmart Supercenter", in any mix of upper and lower case. The banner and the spoken verdict tell you which name on your list fired. An empty list changes nothing.
+- No new permissions in any build. The Play build still has no internet permission at all.
+
 ## v2.34 (version code 46)
 - The CLOSE banner now shows exactly once per offer. Tap it, let the 30 seconds run out, or take or pass the offer on the card itself: the banner is gone and it does not come back for that offer. No repeat pop-ups while a card sits on screen.
 - If you press Accept or Decline on the offer card while the CLOSE banner is up, the banner dismisses itself the moment the card leaves the screen.
