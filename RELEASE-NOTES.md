@@ -1,5 +1,9 @@
 # Auto-Dasher release notes
 
+## v2.37 (version code 49)
+- Fixed: the Skip List now ignores punctuation when it matches. In 2.35 and 2.36, "Lowes" on your list did not catch an offer from "Lowe's" — the apostrophe broke the match, and the offer judged on its numbers. Now the apostrophes, hyphens and spaces do not matter: "Lowes" catches "Lowe's", "McDonalds" catches "McDonald's", "7 Eleven" catches "7-Eleven". Your list itself is unchanged; only the matching got smarter.
+- No new permissions in any build. The Play build still has no internet permission at all.
+
 ## v2.36 (version code 48)
 - New: Keep screen on while dashing. While the Dasher app is in front, the screen stays awake — no more timing out mid-offer or mid-delivery. Leave the Dasher app and your regular screen timeout takes over again on its own; a 30-second grace means a quick hop to another app and back does not drop it. It is a switch in settings, on by default, and it never changes your phone's timeout setting: the hold exists only while the app holds it.
 - No new permissions in any build. The Play build still has no internet permission at all.
