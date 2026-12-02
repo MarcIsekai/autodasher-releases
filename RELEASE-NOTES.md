@@ -1,5 +1,9 @@
 # Auto-Dasher release notes
 
+## v2.36 (version code 48)
+- New: Keep screen on while dashing. While the Dasher app is in front, the screen stays awake — no more timing out mid-offer or mid-delivery. Leave the Dasher app and your regular screen timeout takes over again on its own; a 30-second grace means a quick hop to another app and back does not drop it. It is a switch in settings, on by default, and it never changes your phone's timeout setting: the hold exists only while the app holds it.
+- No new permissions in any build. The Play build still has no internet permission at all.
+
 ## v2.35 (version code 47)
 - New: the Skip List. Add a business name in the app and every offer from that business is a SKIP, whatever it pays — and in the automatic modes it declines like any other SKIP. Matching is forgiving: "Walmart" also catches "Walmart Supercenter", in any mix of upper and lower case. The banner and the spoken verdict tell you which name on your list fired. An empty list changes nothing.
 - No new permissions in any build. The Play build still has no internet permission at all.
