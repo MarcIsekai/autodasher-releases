@@ -1,5 +1,9 @@
 # Auto-Dasher release notes
 
+## v2.38 (version code 50)
+- Fixed: the second decline tap could aim at the wrong thing. Declining takes two taps — the card's Decline, then the confirm screen's "Decline offer". The hunt for that second button took the first thing on the screen that mentioned declining, which is the confirm screen's own headline ("Are you sure you want to decline this offer?"), so its taps could land on the sheet around the button instead of the button itself: the confirm screen sat there un-pressed until it timed out and the offer survived. The hunt now scores every candidate on the screen and taps the actual button; if asking the button to click itself still does not take after three tries, it taps the button's centre by coordinates instead. The System Check diary now also records the hunt as it goes — when it started, each tap and what it hit, and whether the decline completed — so if a decline ever fails again, the diary says why.
+- No new permissions in any build. The Play build still has no internet permission at all.
+
 ## v2.37 (version code 49)
 - Fixed: the Skip List now ignores punctuation when it matches. In 2.35 and 2.36, "Lowes" on your list did not catch an offer from "Lowe's" — the apostrophe broke the match, and the offer judged on its numbers. Now the apostrophes, hyphens and spaces do not matter: "Lowes" catches "Lowe's", "McDonalds" catches "McDonald's", "7 Eleven" catches "7-Eleven". Your list itself is unchanged; only the matching got smarter.
 - No new permissions in any build. The Play build still has no internet permission at all.
