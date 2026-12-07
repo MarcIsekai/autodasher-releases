@@ -1,5 +1,9 @@
 # Auto-Dasher release notes
 
+## v2.40 (version code 52)
+- New: cash on delivery gets its own banner. If an offer card says "Collect cash", Auto-Dasher shows a purple COD banner instead of the usual verdict banner — whatever the numbers say, even on an offer the math would have taken or killed. Collecting cash is the driver's call: the COD banner never auto-accepts and never auto-declines, in any mode. It stays up for 30 seconds or until you tap it, shows exactly once per offer like the CLOSE banner, and comes down on its own if you take or pass the offer on the card itself. There is no new setting: the banner only exists when a card says "Collect cash", which only happens if you have cash on delivery turned on in the Dasher app.
+- No new permissions in any build. The Play build still has no internet permission at all.
+
 ## v2.39 (version code 51)
 - New: DashLink mode. DoorDash's DashLink package routes get their own rules, behind their own switch in settings (off until you turn it on). A collapsible DashLink section appears under the switches with six sliders: minimum $/hour ($10 to $100, default $25), max hours (1 to 20 in half-hour steps, default 4.5), max distance (default 75 mi), max orders and max items (default 500 each), and max stops (default 200). The $/mile side judges off the going rate and floor rate you already keep. A route over the miles, orders, items or stops cap, or under the floor rate, is a SKIP with the reason on the banner. A route under the $/hour minimum or the going $/mile rate is a CLOSE call with the miss spelled out. A route that clears everything is GOOD.
 - The hours cap has a 30-minute grace: an estimate up to 30 minutes over the cap is a CLOSE with the overage on the banner, not a hard kill, because the estimate is DoorDash's guess and plenty of dashers finish these routes with time to spare. Past the grace it is a SKIP like any other cap.
