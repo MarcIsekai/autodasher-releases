@@ -1,5 +1,9 @@
 # Auto-Dasher release notes
 
+## v2.42 (version code 54)
+- Fixed: the watcher notification could get stuck on "Trial ended" after you had already unlocked. The notification is a snapshot, and the app only re-asked Google Play whether you own the unlock when the watcher reconnected, which can be days apart — so a change on Play's side (Play cancels test purchases on its own 14-day schedule, for one) left the old text standing long after it stopped being true. The watcher now re-checks your unlock with Google Play every hour, opening the app re-checks too, and the notification is re-posted from the fresh answer each time. Once Play says you own it, the trial ended message clears itself and the regular watching notification comes back.
+- Nothing else changes: same verdicts, same rules, same delays. No new permissions in any build. The Play build still has no internet permission at all.
+
 ## v2.41 (version code 53)
 - New: Instacart mode. If you also run Instacart, flip the Instacart switch in settings and batch offers in the Instacart Shopper app get judged too, by their own rules: a collapsible Instacart section appears under the switches with four sliders — minimum $/hour ($10 to $50, default $25), max distance, max items, and max units (each 1 to 1000, default 1000, so the caps are off until you tighten them). The $/mile side judges off the same going rate and floor rate you already keep in System Check — there is no separate Instacart rate to maintain.
 - Most Instacart cards print no time estimate, so the $/hour is figured from the workload when the card does not print one: one minute per unit plus two and a half minutes per mile. When a card does print an "Est." time, that figure is used exactly. Distances printed in kilometres are converted to miles for judging and display.
